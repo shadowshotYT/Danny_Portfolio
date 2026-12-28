@@ -29,9 +29,71 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Danny | Software Developer & Creative Developer",
+  title: {
+    default: "DANNY.DEV | Software Engineer & Developer",
+    template: "%s | DANNY.DEV",
+  },
+
+  applicationName: "DANNY.DEV",
+
   description:
-    "Explore the portfolio of Danny, a software developer building modern web applications, AI-powered products and interactive digital experiences.",
+    "The portfolio of Danny Binley, a Salesforce Developer and Software Engineer building modern software, AI-powered applications and interactive digital experiences.",
+
+  keywords: [
+    "Danny Binley",
+    "DANNY.DEV",
+    "Software Engineer",
+    "Software Developer",
+    "Salesforce Developer",
+    "Frontend Developer",
+    "Full-Stack Development",
+    "React",
+    "Next.js",
+    "TypeScript",
+    "AI Applications",
+  ],
+
+  authors: [{ name: "Danny Binley" }],
+  creator: "Danny Binley",
+
+  openGraph: {
+    type: "website",
+    locale: "en_GB",
+    title: "DANNY.DEV | Software Engineer & Developer",
+    description:
+      "Explore my software engineering portfolio, professional experience and independent projects across web development, AI and interactive technology.",
+    siteName: "DANNY.DEV",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1712,
+        height: 912,
+        alt: "DANNY.DEV cyberpunk developer portfolio",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "DANNY.DEV | Software Engineer & Developer",
+    description:
+      "Software engineering, AI-powered applications and interactive digital experiences.",
+    images: ["/og-image.png"],
+  },
+
+  icons: {
+    icon: "/favicon.svg",
+    shortcut: "/favicon.svg",
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+    },
+  },
 };
 
 export default function RootLayout({
@@ -40,7 +102,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en-GB">
       <body
         className={`${inter.variable} ${spaceGrotesk.variable} ${orbitron.variable} ${jetbrainsMono.variable}`}
       >
