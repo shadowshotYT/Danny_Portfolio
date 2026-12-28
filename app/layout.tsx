@@ -29,6 +29,8 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://danny-portfolio-dusky.vercel.app"),
+
   title: {
     default: "DANNY.DEV | Software Engineer & Developer",
     template: "%s | DANNY.DEV",
@@ -56,9 +58,14 @@ export const metadata: Metadata = {
   authors: [{ name: "Danny Binley" }],
   creator: "Danny Binley",
 
+  alternates: {
+    canonical: "/",
+  },
+
   openGraph: {
     type: "website",
     locale: "en_GB",
+    url: "/",
     title: "DANNY.DEV | Software Engineer & Developer",
     description:
       "Explore my software engineering portfolio, professional experience and independent projects across web development, AI and interactive technology.",
