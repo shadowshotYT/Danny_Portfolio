@@ -493,19 +493,43 @@ export default function Projects() {
                       </div>
                     </div>
 
+                    {/* Project links */}
+                    {(selectedProject.liveUrl || selectedProject.repositoryUrl) && (
+                      <div className="mt-10 flex flex-wrap gap-3 border-t border-white/10 pt-8">
+                        {selectedProject.liveUrl && (
+                          <a
+                            href={selectedProject.liveUrl}
+                            target="_blank"
+                            rel="noreferrer"
+                            className="inline-flex items-center gap-2 bg-cyan-400 px-5 py-3 font-mono text-[10px] font-bold tracking-widest text-[#080a12] transition-colors hover:bg-cyan-300"
+                          >
+                            VIEW LIVE PROJECT <ExternalLink size={14} />
+                          </a>
+                        )}
+                        {selectedProject.repositoryUrl && (
+                          <a
+                            href={selectedProject.repositoryUrl}
+                            target="_blank"
+                            rel="noreferrer"
+                            className="inline-flex items-center gap-2 border border-white/15 px-5 py-3 font-mono text-[10px] tracking-widest text-slate-300 transition-colors hover:border-cyan-400/40 hover:text-cyan-300"
+                          >
+                            VIEW SOURCE CODE <ExternalLink size={14} />
+                          </a>
+                        )}
+                      </div>
+                    )}
+
                     {/* Modal footer */}
                     <div className="mt-10 flex flex-col justify-between gap-4 border-t border-white/10 pt-6 sm:flex-row sm:items-center">
                       <p className="font-mono text-[9px] tracking-widest text-slate-600">
                         DANNY.DEV / END OF CASE STUDY
                       </p>
-
                       <button
                         type="button"
                         onClick={closeModal}
                         className="flex items-center gap-2 font-mono text-[10px] tracking-widest text-cyan-400 transition-colors hover:text-white"
                       >
-                        CLOSE CASE STUDY
-                        <X size={14} />
+                        CLOSE CASE STUDY <X size={14} />
                       </button>
                     </div>
                   </div>
